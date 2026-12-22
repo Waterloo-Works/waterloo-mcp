@@ -1,0 +1,11 @@
+{
+  "name": "waterloo",
+  "displayName": "Waterloo",
+  "version": "1.0.0",
+  "description": "Find public jobs and internships, compare up to five roles, and open the listings on Waterloo.app.",
+  "author": { "name": "Waterloo.app" },
+  "homepage": "https://waterloo.app/agents?ref=waterloo.app",
+  "logo": "assets/logo.png",
+  "keywords": ["jobs", "internships", "engineering", "careers"],
+  "mcpServers": "./mcp.json"
+}
