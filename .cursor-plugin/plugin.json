@@ -5,6 +5,7 @@
   "description": "Find public jobs and internships, compare up to five roles, and open the listings on Waterloo.app.",
   "author": { "name": "Waterloo.app" },
   "homepage": "https://waterloo.app/agents?ref=waterloo.app",
+  "license": "Apache-2.0",
   "logo": "assets/logo.png",
   "keywords": ["jobs", "internships", "engineering", "careers"],
   "mcpServers": "./mcp.json"
